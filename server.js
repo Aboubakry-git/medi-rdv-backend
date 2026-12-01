@@ -19,7 +19,7 @@ const app = express();
 // Middlewares globaux
 app.use(cors());
 
-// 👇 SOLUTION : express.json() avec strict: false pour tolérer les corps "null" 👇
+// SOLUTION : express.json() avec strict: false pour tolérer les corps "null"
 app.use(express.json({ strict: false }));
 
 // Configuration de Multer pour l'upload
